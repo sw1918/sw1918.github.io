@@ -16,6 +16,7 @@ const personLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: site.name,
+   alternateName: [site.altName],
   jobTitle: site.title,
   affiliation: { '@type': 'Organization', name: site.affiliation },
   url: Astro.site?.href,
@@ -36,6 +37,7 @@ const personLd = {
         My work appears at venues including CHI and CSCW. I teach courses on design methods, research methods, input and
         interaction, social media, and tech ethics.
       </p>
+      <p>I go by Spencer Williams when I publish papers, and at my work at the University of Washington. I go by Spencer Zhao-Williams in other contexts (creative work, personally).</p>
       <p>
         I lead the <a href="https://pulse-lab-uw.github.io/">PULSE Lab</a> at the University of Washington.
       </p>

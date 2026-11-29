@@ -4,6 +4,7 @@ export const site = {
   name: 'Spencer Zhao-Williams',
   // Used to bold your name in author lists. Match how it appears in citations.
   authorName: 'Spencer Williams',
+  altName: 'Spencer Williams',
   title: 'Assistant Teaching Professor',
   affiliation: 'University of Washington, Information School',
   email: 'sw1918@uw.edu',

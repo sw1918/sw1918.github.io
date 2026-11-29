@@ -9,7 +9,9 @@ interface Props {
 }
 
 const { title, description = site.description, image } = Astro.props;
-const pageTitle = title ? `${title} · ${site.name}` : `${site.name} · ${site.title}, ${site.affiliation}`;
+const pageTitle = title
+  ? `${title} · ${site.name}`
+  : `${site.name} (${site.altName}) · ${site.title}, ${site.affiliation}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const isCurrent = (href: string) => path === href || path.startsWith(href + '/');
