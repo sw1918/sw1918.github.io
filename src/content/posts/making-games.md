@@ -1,7 +1,7 @@
 ---
 title: Reflecting on Why I Made a Game
 date: 2026-12-19
-description: This is just a placeholder. 
+description: Was selling my game worth it? Read on!
 tags: [game dev]
 ---
 
