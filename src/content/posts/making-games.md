@@ -11,11 +11,11 @@ I wanted to be a composer when I was a teenager. I’m not sure if I was good en
 
 Over time, that’s how I found myself in academia; I wanted an interesting, stable career that would afford a middle-class lifestyle. Through pretty significant effort and a huge amount of luck, I’ve landed in a pretty great job. It’s fun, interesting, deeply satisfying, and I get to tackle really exciting problems as an educator and researcher. That said, even the best job in the world is still a job. 
 
-As a teaching professor, I think I would describe my work as **instrumental**. 
+As a teaching professor, I think I would describe my work as, in part, **instrumental**. 
 
 When I teach a class, my first priority is to my students. I want them to learn and grow, to think about the world differently, and to build the skills and ethics needed to become expert technologists and make the world a better place. I also want them to leave good course evaluation scores, and I want my colleagues to perceive me as a strong teacher, because I want to keep my job and get promoted. The instrumental goals of teaching-as-livelihood are **usually** aligned with the deeper goals of teaching well in itself, but the correlation isn’t perfect, and they represent another layer I need to consider in my work. 
 
-Research is the same way. I do research because I am curious about the world, and I think there are important challenges in the science communication space that, if solved, would make the world a much better place. I also do research because I want to keep putting lines on my CV, to increase my citation count and h-index. I do research because I want to help my students get papers published, so they can get jobs more easily. Again, these two sets of goals are mostly aligned, but not entirely (if you’ve ever had to make weird concessions to satisfy reviewers, you know what I mean). 
+Research is the same way. I do research because I am curious about the world, and I think there are important challenges in the science communication space that, if solved, would make the world a much better place. I also do research because I want to keep putting lines on my CV, to increase my citation count and h-index. Again, these two sets of goals are mostly aligned, but not entirely (if you’ve ever had to make weird concessions to satisfy reviewers, you know what I mean). 
 
 All of these instrumental goals are downstream of the same basic anxiety: earning a living. They don’t make my work less satisfying, or less interesting, but they *are* an additional set of constraints that make the whole endeavor that much more stressful. To be clear, I’m not complaining; every job in the world is like this (unless you have enough wealth to be financially independent, so as not to fear losing your job, but alas…).
 
@@ -35,9 +35,9 @@ I don’t want this to come across like I think commercializing art makes it les
 
 I do think, though, there was a tension between my original relationship with the project and its new reality as a commercial endeavor. Now, as I think about my next game dev project, I realize it’s a tension I need to work through. 
 
-On the one hand, I could just choose not to sell my next project, releasing it for free to anyone who feels like playing. This would reduce any external pressure to achieve a particular standard, and I can project it in much the same way I originally approached HeroNet. This would definitely be the path of least resistance, and probably a lot of fun.
+On the one hand, I could just choose not to sell my next project, releasing it for free to anyone who feels like playing. This would reduce any external pressure to achieve a particular standard, and I can approach it in much the same way I originally approached HeroNet. This would definitely be the path of least resistance, and probably a lot of fun.
 
 However, I now have this nagging feeling. If HeroNet isn’t successful, am I capable of developing something that is? If cream really rises to the top, couldn’t I, in theory, make a game so good that it will inevitably succeed? Isn’t this, at least to some extent, downstream of my original goal of building something great for its own sake? My PhD advisor, Gary Hsieh, would often say, “Do good work, and success will follow.” Maybe I don’t need to worry about success, and all its instrumental baggage. Maybe I just need to focus on doing good work, for its own sake, and trust that as my own standards rise and my craft improves, success or failure will follow as they may.
 
-After all, unlike my job, failure to sell my game doesn’t mean I’m out on the streets (and frankly, if it did, I would be in pretty big trouble!). 
+After all, unlike my job, failure to sell my game doesn’t mean I’m out on the streets (and frankly, if it did, I would be in pretty big trouble!). I don't *need* to develop a succesful game, in the way I need to be good at my job. I *want* to create something great, and even if I never do, the struggle is worth it for its own sake. Like Camus said, one must imagine Sisyphus happy, and what could be more Sisyphian than trying to develop a successful indie game these days?  
 
