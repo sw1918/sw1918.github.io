@@ -39,5 +39,7 @@ On the one hand, I could just choose not to sell my next project, releasing it f
 
 However, I now have this nagging feeling. If HeroNet isn’t successful, am I capable of developing something that is? If cream really rises to the top, couldn’t I, in theory, make a game so good that it will inevitably succeed? Isn’t this, at least to some extent, downstream of my original goal of building something great for its own sake? My PhD advisor, Gary Hsieh, would often say, “Do good work, and success will follow.” Maybe I don’t need to worry about success, and all its instrumental baggage. Maybe I just need to focus on doing good work, for its own sake, and trust that as my own standards rise and my craft improves, success or failure will follow as they may.
 
-After all, unlike my job, failure to sell my game doesn’t mean I’m out on the streets (and frankly, if it did, I would be in pretty big trouble!). I don't *need* to develop a succesful game, in the way I need to be good at my job. I *want* to create something great, and even if I never do, the struggle is worth it for its own sake. Like Camus said, one must imagine Sisyphus happy, and what could be more Sisyphian than trying to develop a successful indie game these days?  
+After all, unlike my job, failure to sell my game doesn’t mean I’m out on the streets (and frankly, if it did, I would be in pretty big trouble!). I don't *need* to develop a succesful game, in the way I need to be good at my job. I *want* to create something great, and even if I never do, the struggle is worth it for its own sake. 
+
+(Like Camus said, one must imagine Sisyphus happy, and what could be more Sisyphian than trying to develop a successful indie game these days?)  
 
